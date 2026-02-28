@@ -1,65 +1,182 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import HeroSection from "@/components/HeroSection";
+import FeaturesSection from "@/components/FeaturesSection";
+import ProductsSection from "@/components/ProductsSection";
+import FAQSection from "@/components/FAQSection";
+
+export const metadata: Metadata = {
+  title:
+    "Educational Trainer Kits | Premium Engineering Lab Equipment — Lovosis Technology",
+  description:
+    "India's leading manufacturer & supplier of educational trainer kits for engineering labs — Automobile, Electrical, Electronic, Mechanical & Refrigeration trainers. Trusted by 500+ institutions. A product line by Lovosis Technology Pvt Ltd, Bengaluru.",
+  alternates: { canonical: "https://educationaltrainerkits.com" },
+  openGraph: {
+    url: "https://educationaltrainerkits.com",
+    title:
+      "Educational Trainer Kits | Premium Engineering Lab Equipment — Lovosis Technology",
+    description:
+      "Premium educational trainer kits for engineering labs. Automobile, Electrical, Electronic, Mechanical & Refrigeration trainers. Trusted by 500+ institutions across India.",
+  },
+};
+
+/* ── JSON-LD Structured Data ── */
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Lovosis Technology Private Limited",
+  alternateName: ["Lovosis", "Educational TrainerKits"],
+  url: "https://lovosis.in",
+  logo: "https://educationaltrainerkits.com/logo.png",
+  sameAs: [
+    "https://www.linkedin.com/company/lovosis-technology-private-limited/",
+    "https://www.instagram.com/lovosis_technology/",
+    "https://www.facebook.com/p/LovosisTechnology-61572576592724/",
+  ],
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      telephone: "+91-9747745544",
+      contactType: "sales",
+      areaServed: "IN",
+      availableLanguage: ["English", "Hindi"],
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: "+91-7012970281",
+      contactType: "customer service",
+      areaServed: "IN",
+    },
+  ],
+  address: {
+    "@type": "PostalAddress",
+    streetAddress:
+      "No 942, 1st floor, 21st Main Rd, HSR Layout Sector 1",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    postalCode: "560102",
+    addressCountry: "IN",
+  },
+  email: "info@lovosis.in",
+  description:
+    "Lovosis Technology is a leading manufacturer and supplier of educational trainer kits and engineering lab equipment in India.",
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Educational TrainerKits",
+  url: "https://educationaltrainerkits.com",
+  description:
+    "Premium educational trainer kits for engineering labs by Lovosis Technology.",
+  publisher: {
+    "@type": "Organization",
+    name: "Lovosis Technology Private Limited",
+    url: "https://lovosis.in",
+  },
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate:
+        "https://educationaltrainerkits.com/products?search={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  },
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://educationaltrainerkits.com",
+    },
+  ],
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "What types of educational trainer kits do you offer?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "We offer a comprehensive range of educational trainer kits across five categories: Automobile Engineering, Electrical Engineering, Electronic Engineering, Mechanical Engineering, and Refrigeration & Air Conditioning. Each kit is designed for hands-on practical learning in engineering labs.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Who manufactures these educational trainer kits?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "All educational trainer kits are manufactured by Lovosis Technology Private Limited, a Bengaluru-based company specializing in premium engineering lab equipment. Visit lovosis.in for more information.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you supply trainer kits to engineering colleges and polytechnics?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes, we supply educational trainer kits to engineering colleges, polytechnics, ITIs, and vocational training institutes across India. Over 500 institutions trust our equipment for their labs.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How can I get a quote for lab equipment?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "You can request a quote by visiting our contact page at lovosis.in/Contact, calling us at +91 9747745544, or emailing info@lovosis.in. Our team will respond within 24 hours.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you offer installation and after-sales support?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes, Lovosis Technology provides complete installation support and after-sales service for all educational trainer kits. We also offer training for faculty members on using the equipment effectively.",
+      },
+    },
+  ],
+};
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      {/* JSON-LD Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(organizationJsonLd),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(websiteJsonLd),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbJsonLd),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqJsonLd),
+        }}
+      />
+
+      <HeroSection />
+      <FeaturesSection />
+      <ProductsSection />
+      <FAQSection />
+    </>
   );
 }
