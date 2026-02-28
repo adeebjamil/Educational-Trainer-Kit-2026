@@ -82,7 +82,7 @@ function FAQItem({
     >
       <button
         onClick={toggle}
-        className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left group"
+        className="w-full flex items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-4 sm:py-5 text-left group"
       >
         <div className="flex items-center gap-4">
           <span className="flex-shrink-0 text-[13px] font-bold text-[#DC2626]/60 tabular-nums">
@@ -116,7 +116,7 @@ function FAQItem({
         }`}
       >
         <div className="overflow-hidden">
-          <p className="px-6 pb-6 pl-16 text-[14px] sm:text-[15px] text-white/40 leading-relaxed">
+          <p className="px-4 sm:px-6 pb-5 sm:pb-6 pl-10 sm:pl-16 text-[13px] sm:text-[15px] text-white/40 leading-relaxed">
             {faq.answer}
           </p>
         </div>
@@ -133,7 +133,7 @@ export default function FAQSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-28 sm:py-36 bg-[#0a0a0a] overflow-hidden"
+      className="relative py-20 sm:py-28 md:py-36 bg-[#0a0a0a] overflow-hidden"
     >
       {/* ── Background ── */}
       <div className="absolute inset-0 pointer-events-none">
@@ -198,7 +198,7 @@ export default function FAQSection() {
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          <div className="inline-flex flex-col items-center gap-5 px-10 py-8 rounded-2xl bg-white/[0.02] border border-white/[0.06]">
+          <div className="inline-flex flex-col items-center gap-4 sm:gap-5 px-6 sm:px-10 py-6 sm:py-8 rounded-2xl bg-white/[0.02] border border-white/[0.06] w-full sm:w-auto">
             <div>
               <h3 className="text-lg font-bold text-white mb-1">
                 Still have questions?

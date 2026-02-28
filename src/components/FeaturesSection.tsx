@@ -188,7 +188,7 @@ export default function FeaturesSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-28 sm:py-36 bg-[#0a0a0a] overflow-hidden"
+      className="relative py-20 sm:py-28 md:py-36 bg-[#0a0a0a] overflow-hidden"
     >
       {/* ── Background decoration ── */}
       <div className="absolute inset-0 pointer-events-none">
@@ -208,7 +208,7 @@ export default function FeaturesSection() {
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Section header ── */}
         <div
-          className={`text-center mb-20 transition-all duration-700 ${
+          className={`text-center mb-12 sm:mb-16 md:mb-20 transition-all duration-700 ${
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
@@ -250,7 +250,7 @@ export default function FeaturesSection() {
                   }}
                 />
 
-                <div className="relative h-full rounded-2xl bg-white/[0.03] border border-white/[0.07] p-7 sm:p-8 backdrop-blur-sm transition-all duration-500 group-hover:bg-white/[0.06] group-hover:border-white/[0.12] group-hover:shadow-xl group-hover:shadow-black/20 group-hover:-translate-y-1">
+                <div className="relative h-full rounded-2xl bg-white/[0.03] border border-white/[0.07] p-6 sm:p-7 md:p-8 backdrop-blur-sm transition-all duration-500 group-hover:bg-white/[0.06] group-hover:border-white/[0.12] group-hover:shadow-xl group-hover:shadow-black/20 group-hover:-translate-y-1">
                   <div
                     className={`inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br ${feature.gradient} mb-5 shadow-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3`}
                     style={{ boxShadow: `0 8px 24px ${feature.color}30` }}
@@ -268,7 +268,7 @@ export default function FeaturesSection() {
 
                   <button
                     onClick={() => openModal(i)}
-                    className="flex items-center gap-1.5 text-sm font-semibold opacity-0 translate-x-[-4px] group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-400 cursor-pointer"
+                    className="flex items-center gap-1.5 text-sm font-semibold md:opacity-0 md:translate-x-[-4px] md:group-hover:opacity-100 md:group-hover:translate-x-0 transition-all duration-400 cursor-pointer"
                     style={{ color: feature.color }}
                   >
                     Learn more
@@ -286,7 +286,7 @@ export default function FeaturesSection() {
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          <div className="inline-flex flex-col sm:flex-row items-center gap-6 p-8 sm:p-10 rounded-2xl bg-gradient-to-br from-[#1a1a1a] to-[#111] border border-white/[0.05] shadow-2xl shadow-black/10">
+          <div className="inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6 p-6 sm:p-8 md:p-10 rounded-2xl bg-gradient-to-br from-[#1a1a1a] to-[#111] border border-white/[0.05] shadow-2xl shadow-black/10 w-full sm:w-auto">
             <div className="text-center sm:text-left">
               <h3 className="text-xl sm:text-2xl font-bold text-white mb-1.5">
                 Ready to upgrade your lab?
@@ -317,7 +317,7 @@ export default function FeaturesSection() {
 
           {/* Modal */}
           <div
-            className="relative w-full max-w-lg max-h-[85vh] overflow-y-auto rounded-2xl bg-[#111] border border-white/[0.08] shadow-2xl shadow-black/40 animate-[scaleIn_250ms_ease-out]"
+            className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-[#111] border border-white/[0.08] shadow-2xl shadow-black/40 animate-[scaleIn_250ms_ease-out]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Top accent bar */}
@@ -336,7 +336,7 @@ export default function FeaturesSection() {
               <X className="w-4 h-4" />
             </button>
 
-            <div className="p-6 sm:p-8">
+            <div className="p-5 sm:p-6 md:p-8">
               {/* Header */}
               <div className="flex items-start gap-4 mb-6">
                 <div
@@ -348,8 +348,8 @@ export default function FeaturesSection() {
                     return <Icon className="w-6 h-6 text-white" strokeWidth={2} />;
                   })()}
                 </div>
-                <div className="pr-8">
-                  <h3 className="text-xl sm:text-2xl font-bold text-white mb-1">
+                <div className="pr-6 sm:pr-8">
+                  <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-1">
                     {activeData.title}
                   </h3>
                   <p className="text-sm text-white/40">{activeData.description}</p>

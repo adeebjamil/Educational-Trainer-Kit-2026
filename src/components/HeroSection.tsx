@@ -59,13 +59,13 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-[#0a0a0a]">
+    <section className="relative min-h-[100dvh] flex flex-col items-center justify-center overflow-hidden bg-[#0a0a0a]">
       {/* ── Ambient background effects ── */}
       <div className="absolute inset-0 pointer-events-none">
         {/* Gradient orbs */}
-        <div className="absolute top-[-20%] left-[-10%] w-[600px] h-[600px] bg-[#DC2626]/10 rounded-full blur-[120px] animate-pulse-slow" />
-        <div className="absolute bottom-[-20%] right-[-10%] w-[500px] h-[500px] bg-[#DC2626]/8 rounded-full blur-[100px] animate-pulse-slow animation-delay-2000" />
-        <div className="absolute top-[30%] right-[20%] w-[300px] h-[300px] bg-[#ff6b3520] rounded-full blur-[80px] animate-float" />
+        <div className="absolute top-[-20%] left-[-10%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-[#DC2626]/10 rounded-full blur-[80px] sm:blur-[120px] animate-pulse-slow" />
+        <div className="absolute bottom-[-20%] right-[-10%] w-[250px] sm:w-[500px] h-[250px] sm:h-[500px] bg-[#DC2626]/8 rounded-full blur-[60px] sm:blur-[100px] animate-pulse-slow animation-delay-2000" />
+        <div className="absolute top-[30%] right-[20%] w-[150px] sm:w-[300px] h-[150px] sm:h-[300px] bg-[#ff6b3520] rounded-full blur-[60px] sm:blur-[80px] animate-float" />
 
         {/* Grid pattern overlay */}
         <div
@@ -98,7 +98,7 @@ export default function HeroSection() {
       </div>
 
       {/* ── Content ── */}
-      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-8 pb-10 sm:pb-16">
         {/* Badge */}
         <div className="flex justify-center mb-8 animate-fade-in-up">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.08] backdrop-blur-sm">
@@ -130,10 +130,10 @@ export default function HeroSection() {
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex flex-wrap items-center justify-center gap-4 mb-14 animate-fade-in-up animation-delay-600">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10 sm:mb-14 animate-fade-in-up animation-delay-600">
           <a
             href="/products"
-            className="group relative inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#EF4444] text-white font-semibold text-[15px] shadow-[0_0_30px_rgba(220,38,38,0.4)] hover:shadow-[0_0_50px_rgba(220,38,38,0.6)] transition-all duration-500 hover:scale-105"
+            className="group relative inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#EF4444] text-white font-semibold text-[15px] shadow-[0_0_30px_rgba(220,38,38,0.4)] hover:shadow-[0_0_50px_rgba(220,38,38,0.6)] transition-all duration-500 hover:scale-105"
           >
             Explore Products
             <svg
@@ -154,7 +154,7 @@ export default function HeroSection() {
             href="https://lovosis.in/Contact"
             target="_blank"
             rel="noopener"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/[0.06] border border-white/[0.1] text-white/80 hover:text-white font-semibold text-[15px] backdrop-blur-sm hover:bg-white/[0.1] transition-all duration-300 hover:scale-105"
+            className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full bg-white/[0.06] border border-white/[0.1] text-white/80 hover:text-white font-semibold text-[15px] backdrop-blur-sm hover:bg-white/[0.1] transition-all duration-300 hover:scale-105"
           >
             Get in Touch
           </a>
@@ -295,11 +295,11 @@ export default function HeroSection() {
         </div>
 
         {/* ── Trust badges ── */}
-        <div className="mt-14 flex flex-col items-center gap-4 animate-fade-in-up animation-delay-1000">
-          <p className="text-[13px] text-white/30 uppercase tracking-[0.2em] font-medium">
+        <div className="mt-10 sm:mt-14 flex flex-col items-center gap-3 sm:gap-4 animate-fade-in-up animation-delay-1000">
+          <p className="text-[12px] sm:text-[13px] text-white/30 uppercase tracking-[0.15em] sm:tracking-[0.2em] font-medium">
             Trusted by leading institutions
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-10 gap-y-3 sm:gap-y-4">
             {["500+ Colleges", "50,000+ Students", "100+ Products", "15+ Years"].map(
               (stat) => (
                 <div key={stat} className="flex items-center gap-2 group">

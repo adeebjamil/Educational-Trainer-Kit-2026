@@ -79,7 +79,7 @@ export default function ProductsSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-28 sm:py-36 bg-[#0a0a0a] overflow-hidden"
+      className="relative py-20 sm:py-28 md:py-36 bg-[#0a0a0a] overflow-hidden"
     >
       {/* ── Background ── */}
       <div className="absolute inset-0 pointer-events-none">
@@ -99,7 +99,7 @@ export default function ProductsSection() {
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Section header ── */}
         <div
-          className={`flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-16 transition-all duration-700 ${
+          className={`flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 sm:gap-6 mb-10 sm:mb-16 transition-all duration-700 ${
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
@@ -187,7 +187,7 @@ export default function ProductsSection() {
                       {/* Quick view link */}
                       <a
                         href="/products"
-                        className="absolute top-3 right-3 p-2 rounded-full bg-black/50 text-white opacity-0 group-hover:opacity-100 hover:bg-red-600 transition-all duration-300 backdrop-blur-sm"
+                        className="absolute top-3 right-3 p-2 rounded-full bg-black/50 text-white md:opacity-0 md:group-hover:opacity-100 hover:bg-red-600 transition-all duration-300 backdrop-blur-sm"
                       >
                         <Eye className="w-4 h-4" />
                       </a>
@@ -234,11 +234,11 @@ export default function ProductsSection() {
 
         {/* ── Stats bar ── */}
         <div
-          className={`mt-20 rounded-2xl border border-white/[0.06] bg-white/[0.02] backdrop-blur-sm p-8 sm:p-10 transition-all duration-700 delay-500 ${
+          className={`mt-12 sm:mt-20 rounded-2xl border border-white/[0.06] bg-white/[0.02] backdrop-blur-sm p-6 sm:p-8 md:p-10 transition-all duration-700 delay-500 ${
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-4">
             {[
               { value: "100+", label: "Products Available" },
               { value: "500+", label: "Partner Institutions" },
@@ -251,7 +251,7 @@ export default function ProductsSection() {
                   i < arr.length - 1 ? "md:border-r md:border-white/[0.06]" : ""
                 }`}
               >
-                <div className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-[#DC2626] to-[#EF4444] bg-clip-text text-transparent mb-1.5">
+                <div className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#DC2626] to-[#EF4444] bg-clip-text text-transparent mb-1.5">
                   {stat.value}
                 </div>
                 <div className="text-sm text-white/35 font-medium">

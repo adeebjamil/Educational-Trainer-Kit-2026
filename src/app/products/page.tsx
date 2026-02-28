@@ -198,7 +198,7 @@ export default function ProductsPage() {
   return (
     <>
       {/* ── HERO BANNER ──────────────────────────────────────── */}
-      <section className="relative pt-32 pb-20 overflow-hidden bg-[#0a0a0a]">
+      <section className="relative pt-24 sm:pt-32 pb-14 sm:pb-20 overflow-hidden bg-[#0a0a0a]">
         {/* Ambient glow */}
         <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[120px] pointer-events-none" />
         <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-red-500/5 rounded-full blur-[100px] pointer-events-none" />
@@ -222,19 +222,19 @@ export default function ProductsPage() {
               Educational Trainer Kits Catalogue
             </span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
             Our{' '}
             <span className="bg-gradient-to-r from-red-500 to-red-400 bg-clip-text text-transparent">
               Products
             </span>
           </h1>
-          <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-8">
+          <p className="text-gray-400 text-base sm:text-lg md:text-xl max-w-2xl mx-auto mb-6 sm:mb-8 px-2">
             Explore our comprehensive range of educational trainer kits designed for
             hands-on learning in engineering, electronics, and automotive fields.
           </p>
 
           {/* Stats row */}
-          <div className="flex flex-wrap justify-center gap-8 mt-10">
+          <div className="flex flex-wrap justify-center gap-6 sm:gap-8 mt-8 sm:mt-10">
             {[
               { val: allProducts.length + '+', label: 'Products' },
               { val: (categories.length - 1).toString(), label: 'Categories' },
@@ -250,9 +250,9 @@ export default function ProductsPage() {
       </section>
 
       {/* ── FILTER BAR ───────────────────────────────────────── */}
-      <section className="sticky top-[72px] z-40 bg-[#0a0a0a]/95 backdrop-blur-xl border-b border-white/5">
+      <section className="sticky top-[68px] sm:top-[72px] z-40 bg-[#0a0a0a]/95 backdrop-blur-xl border-b border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex flex-col lg:flex-row items-center gap-4">
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
             {/* Search */}
             <div className="relative w-full lg:w-80">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" />
@@ -401,7 +401,7 @@ export default function ProductsPage() {
                           {/* Quick view */}
                           <button
                             onClick={() => openModal(product)}
-                            className="absolute top-3 right-3 p-2 rounded-full bg-black/50 text-white opacity-0 group-hover:opacity-100 hover:bg-red-600 transition-all duration-300 backdrop-blur-sm"
+                            className="absolute top-3 right-3 p-2 rounded-full bg-black/50 text-white md:opacity-0 md:group-hover:opacity-100 hover:bg-red-600 transition-all duration-300 backdrop-blur-sm"
                           >
                             <Eye className="w-4 h-4" />
                           </button>
@@ -456,21 +456,21 @@ export default function ProductsPage() {
       {/* ── CTA BANNER ───────────────────────────────────────── */}
       <section className="bg-[#0a0a0a] pb-20">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-red-600/20 via-red-500/10 to-red-600/20 border border-red-500/20 p-10 md:p-14 text-center">
+          <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-r from-red-600/20 via-red-500/10 to-red-600/20 border border-red-500/20 p-6 sm:p-10 md:p-14 text-center">
             <div className="absolute top-0 right-1/4 w-40 h-40 bg-red-500/10 rounded-full blur-[80px]" />
-            <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 sm:mb-4">
               Can&apos;t find what you need?
             </h2>
-            <p className="text-gray-400 mb-8 max-w-lg mx-auto">
+            <p className="text-gray-400 mb-6 sm:mb-8 max-w-lg mx-auto text-sm sm:text-base">
               We manufacture custom educational trainer kits. Contact us to discuss your
               requirements.
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
+            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4">
               <a
                 href="https://lovosis.in/Contact"
                 target="_blank"
                 rel="noopener"
-                className="inline-flex items-center gap-2 px-7 py-3.5 bg-red-600 hover:bg-red-700 text-white rounded-xl font-medium transition-all duration-300 shadow-lg shadow-red-600/25"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 bg-red-600 hover:bg-red-700 text-white rounded-xl font-medium transition-all duration-300 shadow-lg shadow-red-600/25"
               >
                 Get in Touch
                 <ArrowRight className="w-4 h-4" />
@@ -479,7 +479,7 @@ export default function ProductsPage() {
                 href="https://lovosis.in/Services"
                 target="_blank"
                 rel="noopener"
-                className="inline-flex items-center gap-2 px-7 py-3.5 bg-white/5 hover:bg-white/10 text-white border border-white/10 rounded-xl font-medium transition-all"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 bg-white/5 hover:bg-white/10 text-white border border-white/10 rounded-xl font-medium transition-all"
               >
                 View Services
               </a>
@@ -499,19 +499,19 @@ export default function ProductsPage() {
 
           {/* Modal */}
           <div
-            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-[#111111] border border-white/10 rounded-2xl shadow-2xl"
+            className="relative w-full max-w-3xl max-h-[92vh] overflow-y-auto bg-[#111111] border border-white/10 rounded-2xl shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close */}
             <button
               onClick={closeModal}
-              className="absolute top-4 right-4 z-10 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition"
+              className="absolute top-3 right-3 sm:top-4 sm:right-4 z-10 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition"
             >
               <X className="w-5 h-5" />
             </button>
 
             {/* Image */}
-            <div className="relative aspect-video bg-black/50">
+            <div className="relative aspect-[4/3] sm:aspect-video bg-black/50">
               {selectedProduct.image_url && (
                 <Image
                   src={selectedProduct.image_url}
@@ -524,7 +524,7 @@ export default function ProductsPage() {
             </div>
 
             {/* Content */}
-            <div className="p-6 md:p-8">
+            <div className="p-4 sm:p-6 md:p-8">
               {/* Badge */}
               <div className="mb-4">
                 <span
@@ -536,10 +536,10 @@ export default function ProductsPage() {
                 </span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2 sm:mb-3 pr-8">
                 {selectedProduct.name}
               </h2>
-              <p className="text-gray-400 mb-6 leading-relaxed">
+              <p className="text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base">
                 {selectedProduct.description}
               </p>
 
@@ -549,7 +549,7 @@ export default function ProductsPage() {
                   <h3 className="text-sm font-semibold text-gray-300 uppercase tracking-wider mb-3">
                     Key Features
                   </h3>
-                  <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {selectedProduct.key_features
                       .split('\n')
                       .filter((f) => f.trim())

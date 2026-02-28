@@ -214,9 +214,9 @@ export default function PrivacyPolicyPage() {
         />
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
+      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32 pb-16 sm:pb-20">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full bg-white/[0.05] border border-white/[0.08]">
             <Shield className="w-3.5 h-3.5 text-[#DC2626]" />
             <span className="text-[13px] font-semibold text-white/60 tracking-wide uppercase">
@@ -224,13 +224,13 @@ export default function PrivacyPolicyPage() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-5 tracking-tight leading-[1.1]">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4 sm:mb-5 tracking-tight leading-[1.1]">
             Privacy{" "}
             <span className="bg-gradient-to-r from-[#DC2626] to-[#EF4444] bg-clip-text text-transparent">
               Policy
             </span>
           </h1>
-          <p className="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/40 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Your privacy matters to us. This policy explains how{" "}
             <span className="text-white/60 font-medium">Educational TrainerKits</span> by{" "}
             <a
@@ -252,7 +252,7 @@ export default function PrivacyPolicyPage() {
         </div>
 
         {/* Quick Summary Banner */}
-        <div className="mb-12 rounded-2xl bg-gradient-to-r from-[#DC2626]/[0.08] via-transparent to-[#8B5CF6]/[0.05] border border-white/[0.06] p-6 sm:p-8">
+        <div className="mb-8 sm:mb-12 rounded-2xl bg-gradient-to-r from-[#DC2626]/[0.08] via-transparent to-[#8B5CF6]/[0.05] border border-white/[0.06] p-5 sm:p-6 md:p-8">
           <h3 className="text-lg font-bold text-white mb-3 flex items-center gap-2">
             <Shield className="w-5 h-5 text-[#DC2626]" />
             Quick Summary
@@ -289,7 +289,7 @@ export default function PrivacyPolicyPage() {
                 className="group rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.12] transition-all duration-500 overflow-hidden hover:shadow-xl hover:shadow-black/10"
               >
                 {/* Section header */}
-                <div className="flex items-center gap-4 px-6 sm:px-8 pt-6 sm:pt-8 pb-4">
+                <div className="flex items-start sm:items-center gap-3 sm:gap-4 px-4 sm:px-6 md:px-8 pt-5 sm:pt-6 md:pt-8 pb-3 sm:pb-4">
                   <div
                     className={`inline-flex items-center justify-center w-11 h-11 rounded-xl bg-gradient-to-br ${section.gradient} shadow-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-2`}
                     style={{ boxShadow: `0 8px 24px ${section.color}30` }}
@@ -300,23 +300,23 @@ export default function PrivacyPolicyPage() {
                     <span className="text-[11px] text-white/20 font-mono uppercase tracking-widest">
                       Section {String(idx + 1).padStart(2, "0")}
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-bold text-white/90">
+                    <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-white/90">
                       {section.title}
                     </h2>
                   </div>
                 </div>
 
                 {/* Section content */}
-                <div className="px-6 sm:px-8 pb-6 sm:pb-8 space-y-5">
+                <div className="px-4 sm:px-6 md:px-8 pb-5 sm:pb-6 md:pb-8 space-y-4 sm:space-y-5">
                   {section.content.map((item, i) => (
-                    <div key={i} className="pl-[60px]">
+                    <div key={i} className="pl-0 sm:pl-[60px]">
                       <h3
-                        className="text-sm font-semibold uppercase tracking-wider mb-1.5"
+                        className="text-xs sm:text-sm font-semibold uppercase tracking-wider mb-1 sm:mb-1.5"
                         style={{ color: `${section.color}99` }}
                       >
                         {item.subtitle}
                       </h3>
-                      <p className="text-[15px] text-white/40 leading-relaxed">
+                      <p className="text-sm sm:text-[15px] text-white/40 leading-relaxed">
                         {item.text}
                       </p>
                     </div>
@@ -328,7 +328,7 @@ export default function PrivacyPolicyPage() {
         </div>
 
         {/* Company Info Box */}
-        <div className="mt-12 rounded-2xl bg-white/[0.02] border border-white/[0.06] p-6 sm:p-8">
+        <div className="mt-8 sm:mt-12 rounded-2xl bg-white/[0.02] border border-white/[0.06] p-5 sm:p-6 md:p-8">
           <h3 className="text-lg font-bold text-white mb-4">
             Data Controller Information
           </h3>
@@ -416,15 +416,15 @@ export default function PrivacyPolicyPage() {
         </div>
 
         {/* Contact CTA */}
-        <div className="mt-10 rounded-2xl bg-gradient-to-br from-[#DC2626]/10 via-[#DC2626]/[0.03] to-transparent border border-[#DC2626]/20 p-8 sm:p-10">
+        <div className="mt-8 sm:mt-10 rounded-2xl bg-gradient-to-br from-[#DC2626]/10 via-[#DC2626]/[0.03] to-transparent border border-[#DC2626]/20 p-6 sm:p-8 md:p-10">
           <div className="text-center">
             <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-[#DC2626] to-[#EF4444] shadow-lg shadow-[#DC2626]/20 mb-5">
               <Mail className="w-6 h-6 text-white" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3">
               Questions About Your Privacy?
             </h2>
-            <p className="text-white/40 mb-8 max-w-lg mx-auto leading-relaxed">
+            <p className="text-white/40 mb-6 sm:mb-8 max-w-lg mx-auto leading-relaxed text-sm sm:text-base">
               If you have any questions, concerns, or requests regarding this
               Privacy Policy or our data practices, our team at Lovosis
               Technology is here to help.

@@ -179,9 +179,9 @@ export default function TermsAndConditionsPage() {
         />
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
+      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32 pb-16 sm:pb-20">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full bg-white/[0.05] border border-white/[0.08]">
             <ScrollText className="w-3.5 h-3.5 text-[#DC2626]" />
             <span className="text-[13px] font-semibold text-white/60 tracking-wide uppercase">
@@ -189,13 +189,13 @@ export default function TermsAndConditionsPage() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-5 tracking-tight leading-[1.1]">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4 sm:mb-5 tracking-tight leading-[1.1]">
             Terms &{" "}
             <span className="bg-gradient-to-r from-[#DC2626] to-[#EF4444] bg-clip-text text-transparent">
               Conditions
             </span>
           </h1>
-          <p className="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/40 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Please read these terms carefully before using our website or purchasing
             educational trainer kits from{" "}
             <a
@@ -217,7 +217,7 @@ export default function TermsAndConditionsPage() {
         </div>
 
         {/* Key Points Banner */}
-        <div className="mb-12 rounded-2xl bg-gradient-to-r from-[#DC2626]/[0.08] via-transparent to-[#3B82F6]/[0.05] border border-white/[0.06] p-6 sm:p-8">
+        <div className="mb-8 sm:mb-12 rounded-2xl bg-gradient-to-r from-[#DC2626]/[0.08] via-transparent to-[#3B82F6]/[0.05] border border-white/[0.06] p-5 sm:p-6 md:p-8">
           <h3 className="text-lg font-bold text-white mb-3 flex items-center gap-2">
             <Scale className="w-5 h-5 text-[#DC2626]" />
             Key Points at a Glance
@@ -254,7 +254,7 @@ export default function TermsAndConditionsPage() {
                 className="group rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.12] transition-all duration-500 overflow-hidden hover:shadow-xl hover:shadow-black/10"
               >
                 {/* Section header */}
-                <div className="flex items-center gap-4 px-6 sm:px-8 pt-6 sm:pt-8 pb-2">
+                <div className="flex items-start sm:items-center gap-3 sm:gap-4 px-4 sm:px-6 md:px-8 pt-5 sm:pt-6 md:pt-8 pb-2">
                   <div
                     className={`inline-flex items-center justify-center w-11 h-11 rounded-xl bg-gradient-to-br ${section.gradient} shadow-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-2`}
                     style={{ boxShadow: `0 8px 24px ${section.color}30` }}
@@ -265,22 +265,22 @@ export default function TermsAndConditionsPage() {
                     <span className="text-[11px] text-white/20 font-mono uppercase tracking-widest">
                       Article {String(idx + 1).padStart(2, "0")}
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-bold text-white/90">
+                    <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-white/90">
                       {section.title}
                     </h2>
                   </div>
                 </div>
 
                 {/* Section items */}
-                <div className="px-6 sm:px-8 pb-6 sm:pb-8 pt-3">
-                  <ul className="space-y-3 pl-[60px]">
+                <div className="px-4 sm:px-6 md:px-8 pb-5 sm:pb-6 md:pb-8 pt-3">
+                  <ul className="space-y-3 pl-0 sm:pl-[60px]">
                     {section.items.map((item, i) => (
                       <li key={i} className="relative pl-5">
                         <span
                           className="absolute left-0 top-[10px] w-1.5 h-1.5 rounded-full"
                           style={{ backgroundColor: `${section.color}66` }}
                         />
-                        <p className="text-[15px] text-white/40 leading-relaxed">
+                        <p className="text-sm sm:text-[15px] text-white/40 leading-relaxed">
                           {item}
                         </p>
                       </li>
@@ -293,7 +293,7 @@ export default function TermsAndConditionsPage() {
         </div>
 
         {/* Company Info Box */}
-        <div className="mt-12 rounded-2xl bg-white/[0.02] border border-white/[0.06] p-6 sm:p-8">
+        <div className="mt-8 sm:mt-12 rounded-2xl bg-white/[0.02] border border-white/[0.06] p-5 sm:p-6 md:p-8">
           <h3 className="text-lg font-bold text-white mb-4">
             Company Information
           </h3>
@@ -386,15 +386,15 @@ export default function TermsAndConditionsPage() {
         </div>
 
         {/* Contact CTA */}
-        <div className="mt-10 rounded-2xl bg-gradient-to-br from-[#DC2626]/10 via-[#DC2626]/[0.03] to-transparent border border-[#DC2626]/20 p-8 sm:p-10">
+        <div className="mt-8 sm:mt-10 rounded-2xl bg-gradient-to-br from-[#DC2626]/10 via-[#DC2626]/[0.03] to-transparent border border-[#DC2626]/20 p-6 sm:p-8 md:p-10">
           <div className="text-center">
             <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-[#DC2626] to-[#EF4444] shadow-lg shadow-[#DC2626]/20 mb-5">
               <Mail className="w-6 h-6 text-white" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3">
               Have Questions About Our Terms?
             </h2>
-            <p className="text-white/40 mb-8 max-w-lg mx-auto leading-relaxed">
+            <p className="text-white/40 mb-6 sm:mb-8 max-w-lg mx-auto leading-relaxed text-sm sm:text-base">
               If you need clarification on any of these terms, have specific
               requirements for institutional purchases, or need custom
               agreements, our team at Lovosis Technology is here to help.

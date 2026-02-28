@@ -55,9 +55,9 @@ export default function Footer() {
         <div className="h-px bg-gradient-to-r from-transparent via-white/[0.08] to-transparent" />
 
         {/* ── Main footer content ── */}
-        <div className="py-16 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8">
+        <div className="py-12 sm:py-16 md:py-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-8">
           {/* Brand column */}
-          <div className="lg:col-span-4">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link href="/" className="inline-block mb-6">
               <Image
                 src="/logo.png"
@@ -113,7 +113,7 @@ export default function Footer() {
           {/* Link columns */}
           {Object.entries(footerLinks).map(([title, links]) => (
             <div key={title} className="lg:col-span-2">
-              <h4 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-5">
+              <h4 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-4 sm:mb-5">
                 {title}
               </h4>
               <ul className="flex flex-col gap-3">
@@ -138,8 +138,8 @@ export default function Footer() {
           ))}
 
           {/* Newsletter column */}
-          <div className="lg:col-span-2">
-            <h4 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-5">
+          <div className="sm:col-span-2 lg:col-span-2">
+            <h4 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-4 sm:mb-5">
               Stay Updated
             </h4>
             <p className="text-[13px] text-white/35 mb-4 leading-relaxed">
@@ -166,9 +166,9 @@ export default function Footer() {
 
         {/* ── Bottom bar ── */}
         <div className="h-px bg-gradient-to-r from-transparent via-white/[0.06] to-transparent" />
-        <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
-            <p className="text-[13px] text-white/25">
+        <div className="py-5 sm:py-6 flex flex-col items-center gap-4 sm:gap-4 sm:flex-row sm:justify-between">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+            <p className="text-[12px] sm:text-[13px] text-white/25 text-center sm:text-left">
               © {new Date().getFullYear()} Educational TrainerKits by{" "}
               <a
                 href="https://lovosis.in"
